@@ -1,0 +1,1 @@
+Coins are the first currency in the game, produce enough of them, and then you can buy buildings that produce even more of them!
