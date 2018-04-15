@@ -1,1 +1,1 @@
-Buildings are the main feature of the game, to start click on Building 1, from there, you can continue to buy up to building 9 (At the time of writing).
+Buildings are the main feature of the game, to start click on Building 1, from there, you can continue to buy up to building 10 (At the time of writing).
