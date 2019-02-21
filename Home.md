@@ -1,1 +1,3 @@
-Welcome to NGC Man's Game wiki! (Working Title)
+Welcome to the Neutrino Multiverse wiki!
+
+The game with over 100 buildings.
